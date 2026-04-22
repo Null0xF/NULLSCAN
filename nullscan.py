@@ -42,7 +42,7 @@ async def main():
      | . ` | | |_| || |___ | |___
      |_|\__|  \__,_||_____||_____|
 
-   [ NULLSCAN V4 - ADVANCED RECON ENGINE ]
+   [ N. U. L. L. - No User Logged Locally ]
 ==================================================""")
     
     try:
