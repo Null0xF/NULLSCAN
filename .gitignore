@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output and logs
+*.log
+nullscan_output.json
+nullscan_output.csv
+passive_test.json
+test.json
+*.json
+*.csv
+
+# OS specific files
+.DS_Store
+Thumbs.db
