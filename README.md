@@ -84,7 +84,7 @@ nullscan/
 ### Standard (Python 3.8+)
 Clone the repository:
 ```bash
-git clone https://github.com/yourusername/nullscan.git
+git clone https://github.com/Null0xF/nullscan.git
 cd nullscan
 ```
 Ensure you have Python 3.8+ installed:
